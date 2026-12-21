@@ -102,17 +102,17 @@
     "url": "https://secrets.iterate.ch/alive",
     "icon": "https://icons.duckduckgo.com/ip3/secrets.iterate.ch.ico",
     "slug": "iterate-gmb-h-vaultwarden",
-    "status": "down",
-    "uptime": "97.50%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "97.50%",
-    "time": 736,
-    "timeDay": 374,
-    "timeWeek": 478,
-    "timeMonth": 464,
-    "timeYear": 736,
+    "status": "up",
+    "uptime": "97.49%",
+    "uptimeDay": "99.27%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "97.49%",
+    "time": 731,
+    "timeDay": 367,
+    "timeWeek": 464,
+    "timeMonth": 460,
+    "timeYear": 731,
     "dailyMinutesDown": {
       "2026-10-29": 96,
       "2026-10-30": 118,
@@ -122,7 +122,7 @@
       "2026-11-03": 451,
       "2026-11-04": 218,
       "2026-11-05": 128,
-      "2026-12-21": 0
+      "2026-12-21": 11
     }
   },
   {
